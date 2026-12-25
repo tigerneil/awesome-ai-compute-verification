@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">AI Compute Verification Landscape (1977–2026)</title>
+  <desc id="desc">Four pillars and twelve canonical domains spanning cryptographic proofs, optimistic and sampling verification, hardware TEEs and governance, and determinism, API auditing, and verifiable agents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c10"/>
+      <stop offset="55%" stop-color="#0d131b"/>
+      <stop offset="100%" stop-color="#090d12"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1adbc9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1adbc9" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f68832" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f68832" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="steelGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a9f7" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#58a9f7" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="greenGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4fd492" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#4fd492" stop-opacity="0.03"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(215,228,242,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="620" fill="url(#bg)"/>
+  <rect width="1200" height="620" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <text x="52" y="54" fill="#1adbc9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.2">COMPUTE VERIFICATION ATLAS · 1977–2026 · 12 CANONICAL DOMAINS</text>
+  <text x="52" y="92" fill="#edf2f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="700">Landscape of AI Compute Verification</text>
+  <text x="52" y="118" fill="#9fb0c4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">Unifying mathematical soundness, economic dispute games, confidential silicon, batch-invariant execution, and treaty verification.</text>
+
+  <!-- Pillar 1: Cryptographic Proofs -->
+  <rect x="52" y="148" width="262" height="328" rx="12" fill="rgba(16,22,30,0.88)" stroke="rgba(26,219,201,0.28)" stroke-width="1.2"/>
+  <rect x="52" y="148" width="262" height="36" rx="12" fill="url(#tealGlow)"/>
+  <text x="68" y="171" fill="#1adbc9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PILLAR I · CRYPTOGRAPHY</text>
+
+  <rect x="68" y="198" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="80" y="218" fill="#1adbc9" font-family="ui-monospace, monospace" font-size="10">01 // 1977–2026</text>
+  <text x="80" y="236" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Interactive Proofs &amp; Folding</text>
+  <text x="80" y="255" fill="#94a5b8" font-family="sans-serif" font-size="11">Freivalds · GKR · Groth16</text>
+  <text x="80" y="269" fill="#94a5b8" font-family="sans-serif" font-size="11">zk-STARK · Nova · Lasso/Jolt</text>
+
+  <rect x="68" y="288" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="80" y="308" fill="#1adbc9" font-family="ui-monospace, monospace" font-size="10">02 // 2017–2026</text>
+  <text x="80" y="326" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">ZKML &amp; LLM Inference</text>
+  <text x="80" y="345" fill="#94a5b8" font-family="sans-serif" font-size="11">SafetyNets · zkCNN · zkLLM</text>
+  <text x="80" y="359" fill="#94a5b8" font-family="sans-serif" font-size="11">zkGPT · Jolt Atlas · zkInf</text>
+
+  <rect x="68" y="378" width="230" height="82" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="80" y="398" fill="#1adbc9" font-family="ui-monospace, monospace" font-size="10">03 // 2023–2026</text>
+  <text x="80" y="416" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">ZK Training &amp; Provenance</text>
+  <text x="80" y="435" fill="#94a5b8" font-family="sans-serif" font-size="11">zkDL · Kaizen · ZKPROV</text>
+  <text x="80" y="449" fill="#94a5b8" font-family="sans-serif" font-size="11">VeriLoRA · PANDA · zkLLMPoT</text>
+
+  <!-- Pillar 2: Economic & Sampling -->
+  <rect x="330" y="148" width="262" height="328" rx="12" fill="rgba(16,22,30,0.88)" stroke="rgba(88,169,247,0.28)" stroke-width="1.2"/>
+  <rect x="330" y="148" width="262" height="36" rx="12" fill="url(#steelGlow)"/>
+  <text x="346" y="171" fill="#58a9f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PILLAR II · ECONOMIC &amp; LSH</text>
+
+  <rect x="346" y="198" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="358" y="218" fill="#58a9f7" font-family="ui-monospace, monospace" font-size="10">04 // 2024–2026</text>
+  <text x="358" y="236" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Optimistic &amp; Refereed ML</text>
+  <text x="358" y="255" fill="#94a5b8" font-family="sans-serif" font-size="11">opML · opp/ai · Verde</text>
+  <text x="358" y="269" fill="#94a5b8" font-family="sans-serif" font-size="11">OVIG (Stride-s Gradient Audit)</text>
+
+  <rect x="346" y="288" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="358" y="308" fill="#58a9f7" font-family="ui-monospace, monospace" font-size="10">05 // 2024–2026</text>
+  <text x="358" y="326" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Sampling, LSH &amp; Canaries</text>
+  <text x="358" y="345" fill="#94a5b8" font-family="sans-serif" font-size="11">VeriSplit · SVIP · TOPLOC</text>
+  <text x="358" y="359" fill="#94a5b8" font-family="sans-serif" font-size="11">VeriLLM · SaTML'26 · P2P</text>
+
+  <rect x="346" y="378" width="230" height="82" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="358" y="398" fill="#58a9f7" font-family="ui-monospace, monospace" font-size="10">07 // 2021–2026</text>
+  <text x="358" y="416" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">PoL, PoUW &amp; Unlearning</text>
+  <text x="358" y="435" fill="#94a5b8" font-family="sans-serif" font-size="11">Proof-of-Learning · PoL-Broken</text>
+  <text x="358" y="449" fill="#94a5b8" font-family="sans-serif" font-size="11">Incentive-PoL · PoML · Unlearning</text>
+
+  <!-- Pillar 3: Hardware & Governance -->
+  <rect x="608" y="148" width="262" height="328" rx="12" fill="rgba(16,22,30,0.88)" stroke="rgba(79,212,146,0.28)" stroke-width="1.2"/>
+  <rect x="608" y="148" width="262" height="36" rx="12" fill="url(#greenGlow)"/>
+  <text x="624" y="171" fill="#4fd492" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PILLAR III · SILICON &amp; TREATY</text>
+
+  <rect x="624" y="198" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="636" y="218" fill="#4fd492" font-family="ui-monospace, monospace" font-size="10">06 // 2018–2026</text>
+  <text x="636" y="236" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">GPU TEEs &amp; Confidential AI</text>
+  <text x="636" y="255" fill="#94a5b8" font-family="sans-serif" font-size="11">Slalom · ShadowNet · GPUReplay</text>
+  <text x="636" y="269" fill="#94a5b8" font-family="sans-serif" font-size="11">OpenPCC · Serialized Bridge</text>
+
+  <rect x="624" y="288" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="636" y="308" fill="#4fd492" font-family="ui-monospace, monospace" font-size="10">08 // 2024–2026</text>
+  <text x="636" y="326" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Hardware &amp; Compute Gov.</text>
+  <text x="636" y="345" fill="#94a5b8" font-family="sans-serif" font-size="11">Compute Gov · FlexHEG · 6-Layers</text>
+  <text x="636" y="359" fill="#94a5b8" font-family="sans-serif" font-size="11">Taxonomy · Power-Draw Limits</text>
+
+  <rect x="624" y="378" width="230" height="82" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="636" y="398" fill="#4fd492" font-family="ui-monospace, monospace" font-size="10">12 // 2023–2026</text>
+  <text x="636" y="416" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Cost Models &amp; Quantization</text>
+  <text x="636" y="435" fill="#94a5b8" font-family="sans-serif" font-size="11">ZKML Survey · End-to-End AI</text>
+  <text x="636" y="449" fill="#94a5b8" font-family="sans-serif" font-size="11">Bits-Under-ZK · Verifiable Infra</text>
+
+  <!-- Pillar 4: Determinism, APIs & Agents -->
+  <rect x="886" y="148" width="262" height="328" rx="12" fill="rgba(16,22,30,0.88)" stroke="rgba(246,136,50,0.3)" stroke-width="1.2"/>
+  <rect x="886" y="148" width="262" height="36" rx="12" fill="url(#amberGlow)"/>
+  <text x="902" y="171" fill="#f68832" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2">PILLAR IV · SYSTEMS &amp; AGENTS</text>
+
+  <rect x="902" y="198" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="914" y="218" fill="#f68832" font-family="ui-monospace, monospace" font-size="10">09 // 2025–2026</text>
+  <text x="914" y="236" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Batch-Invariant Determinism</text>
+  <text x="914" y="255" fill="#94a5b8" font-family="sans-serif" font-size="11">Batch-Inv Kernels · TBIK</text>
+  <text x="914" y="269" fill="#94a5b8" font-family="sans-serif" font-size="11">LLM-42 · CoRun · Detent</text>
+
+  <rect x="902" y="288" width="230" height="78" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="914" y="308" fill="#f68832" font-family="ui-monospace, monospace" font-size="10">10 // 2024–2026</text>
+  <text x="914" y="326" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Model Identity &amp; API Audits</text>
+  <text x="914" y="345" fill="#94a5b8" font-family="sans-serif" font-size="11">Model Equality Testing (MMD)</text>
+  <text x="914" y="359" fill="#94a5b8" font-family="sans-serif" font-size="11">Shadow APIs · API-TAIL</text>
+
+  <rect x="902" y="378" width="230" height="82" rx="8" fill="rgba(24,33,44,0.85)" stroke="rgba(215,228,242,0.1)"/>
+  <text x="914" y="398" fill="#f68832" font-family="ui-monospace, monospace" font-size="10">11 // 2025–2026</text>
+  <text x="914" y="416" fill="#edf2f7" font-family="sans-serif" font-size="13" font-weight="600">Verifiable Agents &amp; Swarms</text>
+  <text x="914" y="435" fill="#94a5b8" font-family="sans-serif" font-size="11">INTELLECT-2 · Gaia AVS</text>
+  <text x="914" y="449" fill="#94a5b8" font-family="sans-serif" font-size="11">Crypto Binding · zkARc · Crypto×AI</text>
+
+  <!-- Spectrum Bar at Bottom -->
+  <rect x="52" y="502" width="1096" height="80" rx="12" fill="rgba(13,19,27,0.9)" stroke="rgba(215,228,242,0.12)"/>
+  <text x="74" y="528" fill="#9fb0c4" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.4">SOUNDNESS — OVERHEAD — TRUST SPECTRUM</text>
+  <line x1="74" y1="552" x2="1124" y2="552" stroke="rgba(215,228,242,0.22)" stroke-width="2"/>
+  <circle cx="150" cy="552" r="5" fill="#1adbc9"/>
+  <text x="150" y="571" text-anchor="middle" fill="#1adbc9" font-family="sans-serif" font-size="11" font-weight="600">ZKML / GKR (10³–10⁵× prove)</text>
+  <circle cx="400" cy="552" r="5" fill="#58a9f7"/>
+  <text x="400" y="571" text-anchor="middle" fill="#58a9f7" font-family="sans-serif" font-size="11" font-weight="600">opML / Verde (1-of-N referee)</text>
+  <circle cx="660" cy="552" r="5" fill="#63d6d0"/>
+  <text x="660" y="571" text-anchor="middle" fill="#63d6d0" font-family="sans-serif" font-size="11" font-weight="600">TOPLOC / VeriLLM (~1% verify)</text>
+  <circle cx="905" cy="552" r="5" fill="#4fd492"/>
+  <text x="905" y="571" text-anchor="middle" fill="#4fd492" font-family="sans-serif" font-size="11" font-weight="600">GPU TEE / FlexHEG (silicon RoT)</text>
+  <circle cx="1075" cy="552" r="5" fill="#f68832"/>
+  <text x="1075" y="571" text-anchor="middle" fill="#f68832" font-family="sans-serif" font-size="11" font-weight="600">API Audits</text>
+</svg>

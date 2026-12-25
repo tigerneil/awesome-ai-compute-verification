@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compute Verification Atlas — A real-time updating scientific field guide to AI compute verification (1977–2026): 12 canonical domains, typeset LaTeX formulations, interactive Pareto &amp; bisection simulators, and live arXiv sync.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23090c10'/%3E%3Cpath d='M16 5 L27 16 L16 27 L5 16 Z' fill='none' stroke='%232dd4bf' stroke-width='2.4'/%3E%3Cpath d='M16 10.5 L21.5 16 L16 21.5 L10.5 16 Z' fill='%232dd4bf'/%3E%3C/svg%3E">
+  <title>Compute Verification Atlas — Complete Landscape, Proof Systems &amp; Real-Time Research Radar</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('cv-atlas-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous" onload="window.onKaTeXReady && window.onKaTeXReady()"></script>
+  <script defer src="assets/math-markdown.js"></script>
+  <script defer src="assets/landscape-data.js"></script>
+  <script defer src="assets/live-radar.js"></script>
+  <script defer src="assets/network-canvas.js"></script>
+  <script defer src="assets/dynamics-3d.js"></script>
+  <script defer src="assets/equation-plots.js"></script>
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/labs.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" id="brand-home" href="#">
+      <span class="brand-icon" aria-hidden="true">◈</span>
+      compute verification<span class="brand-atlas">/ atlas</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-active" id="nav-dynamics" href="#dynamics-3d">3D Manifold</a>
+      <a id="nav-live" href="#frontier-section">Live radar <span class="tiny-dot" aria-hidden="true"></span></a>
+      <a id="nav-landscape" href="#landscape">Landscape</a>
+      <a id="nav-equations" href="#equations-section">Operators</a>
+      <a id="nav-library" href="#library">Library</a>
+      <a id="nav-labs" href="#labs">Teams</a>
+      <a id="nav-github" href="https://github.com/tigerneil/awesome-ai-compute-verification" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn cmd-trigger" id="open-cmd-palette" aria-label="Open quick command palette (Command+K)">
+        <span aria-hidden="true">⌕</span> <span>Jump</span> <kbd>⌘K</kbd>
+      </button>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to Alabaster light theme" aria-pressed="false">☀ Light</button>
+      <button type="button" class="saved-top" id="saved-top" aria-pressed="false">
+        ▱ <span>Reading list</span> <b id="saved-count">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="dynamics-3d" class="hero-3d dynamics-3d-section" aria-labelledby="hero-3d-title">
+      <div class="hero-3d-header">
+        <div class="hero-3d-title-col">
+          <div class="eyebrow">
+            <span class="eyebrow-index">00 //</span> INTERACTIVE 3D COMPUTE VERIFICATION ATLAS · 1977–2026 · REAL-TIME SYNC
+          </div>
+          <h1 id="hero-3d-title">Trust nothing. Verify every <span>FLOP.</span></h1>
+        </div>
+        <div class="hero-3d-meta-col">
+          <p class="hero-3d-lead">
+            Orbit the live 3D manifold of how AI compute verification evolves—from Freivalds’ checks and GKR sumchecks
+            to ZKML for LLMs, optimistic bisection, H100/B300 GPU TEEs, batch-invariant determinism, and treaty-grade hardware governance.
+          </p>
+          <div class="hero-3d-actions">
+            <a class="primary" id="explore-landscape-cta" href="#landscape">Map 12 domains <span aria-hidden="true">↓</span></a>
+            <a class="text-button" id="explore-library-cta" href="#library">Browse corpus <span aria-hidden="true">↗</span></a>
+            <button type="button" class="text-button" id="random">Surprise me <span aria-hidden="true">⤨</span></button>
+            <div class="d3d-header-stamp">
+              <span id="d3d-telemetry-pill">SPACETIME TERRAIN</span>
+              <span id="d3d-visible-count">74 NOTES ACTIVE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d3d-shell">
+        <div class="d3d-stage">
+          <div class="d3d-toolbar">
+            <div class="d3d-mode-tabs" role="tablist" aria-label="3D visualization lens">
+              <button type="button" class="d3d-tab" id="d3d-mode-terrain" data-d3d-mode="terrain" role="tab" aria-selected="true">Spacetime Terrain</button>
+              <button type="button" class="d3d-tab" id="d3d-mode-capability" data-d3d-mode="capability" role="tab" aria-selected="false">Assurance Phase</button>
+              <button type="button" class="d3d-tab" id="d3d-mode-orbital" data-d3d-mode="orbital" role="tab" aria-selected="false">Paradigm Orbital</button>
+            </div>
+            <div class="d3d-cam-controls" aria-label="3D camera and author controls">
+              <button type="button" class="d3d-switch is-on" id="d3d-authors-toggle" role="switch" aria-checked="true" title="Toggle lead authors on 3D paper nodes and telemetry panel">
+                <span class="d3d-switch-track" aria-hidden="true"><span class="d3d-switch-thumb"></span></span>
+                <span>Lead authors</span>
+              </button>
+              <button type="button" class="d3d-ctrl" id="d3d-preset-iso" data-d3d-preset="iso" title="Isometric 3D view">Iso</button>
+              <button type="button" class="d3d-ctrl" id="d3d-preset-top" data-d3d-preset="top" title="Top-down projection">Top</button>
+              <button type="button" class="d3d-ctrl" id="d3d-preset-side" data-d3d-preset="side" title="Front elevation profile">Side</button>
+              <button type="button" class="d3d-ctrl" id="d3d-orbit" aria-pressed="true" title="Toggle gentle 3D auto-orbit">↻ Orbit</button>
+              <button type="button" class="d3d-ctrl d3d-zoom" id="d3d-zoom-out" aria-label="Zoom out 3D scene">−</button>
+              <button type="button" class="d3d-ctrl d3d-zoom" id="d3d-zoom-in" aria-label="Zoom in 3D scene">+</button>
+            </div>
+          </div>
+
+          <div class="d3d-viewport">
+            <canvas id="dynamics-3d-canvas" aria-label="Interactive 3D visualization of evolving AI compute verification research across 12 canonical domains from 1977 to 2026"></canvas>
+            <div class="d3d-overlay-bottom" aria-hidden="true">
+              <span id="d3d-axis-legend">X: Epoch (1977→2026) · Y: Research Momentum · Z: 12 Canonical Domains</span>
+              <span class="d3d-drag-hint">Drag to orbit · Shift+Scroll or +/− to zoom · Click node to inspect</span>
+            </div>
+          </div>
+
+          <div class="d3d-scrubber">
+            <div class="d3d-scrubber-top">
+              <button type="button" class="d3d-play-btn" id="d3d-play" aria-pressed="false">▶ Play evolution</button>
+              <label class="d3d-slider-wrap" for="d3d-year-slider">
+                <span class="d3d-slider-label">EPOCH</span>
+                <input type="range" id="d3d-year-slider" min="1977" max="2026.95" step="0.15" value="2026.95" aria-label="Scrub AI compute verification epoch year from 1977 to 2026">
+                <output id="d3d-year-display" for="d3d-year-slider">2026 · LIVE</output>
+              </label>
+            </div>
+            <div class="d3d-era-row" role="group" aria-label="Jump to research era">
+              <button type="button" class="d3d-era-chip" id="d3d-era-genesis" data-d3d-era="genesis" aria-pressed="false">1977–2020 · Genesis</button>
+              <button type="button" class="d3d-era-chip" id="d3d-era-scale" data-d3d-era="scale" aria-pressed="false">2021–2023 · PoL &amp; zkCNN</button>
+              <button type="button" class="d3d-era-chip" id="d3d-era-world" data-d3d-era="world-offline" aria-pressed="false">2024–2025 · LLM &amp; opML</button>
+              <button type="button" class="d3d-era-chip" id="d3d-era-frontier" data-d3d-era="frontier" aria-pressed="true">2026 · Hardware &amp; Audits</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="d3d-inspector" aria-label="3D dynamics telemetry inspector">
+          <div class="d3d-inspector-head-bar">
+            <span>VERIFICATION TELEMETRY</span>
+            <span class="d3d-live-key">● LIVE STREAM</span>
+          </div>
+          <div id="d3d-inspector-body" class="d3d-inspector-body"></div>
+        </aside>
+      </div>
+
+      <div id="d3d-domain-bar" class="d3d-domain-bar" role="group" aria-label="Spotlight a domain in 3D"></div>
+    </section>
+
+    <section class="stats" aria-label="Collection statistics">
+      <div>
+        <strong id="resource-count">91</strong>
+        <span>Indexed papers &amp; live preprints</span>
+      </div>
+      <div>
+        <strong id="math-total-stat">76</strong>
+        <span>Notes with formal LaTeX math</span>
+      </div>
+      <div>
+        <strong id="domain-stat">12</strong>
+        <span>Canonical domains (1977–2026)</span>
+      </div>
+      <div class="open-stat">
+        <span class="open-icon" aria-hidden="true">⟳</span>
+        <div>
+          <strong id="live-stat-count">Live sync</strong>
+          <span id="live-stat-sub">Real-time arXiv &amp; HF stream</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="frontier-section" class="frontier-update" aria-labelledby="frontier-update-title">
+      <div class="radar-header-row">
+        <div>
+          <div class="eyebrow">
+            <span class="status-dot live-dot" id="radar-pulse-dot" aria-hidden="true"></span>
+            <span id="live-status">01 // LIVE RADAR · CONNECTING TO PUBLIC ARXIV &amp; HF FEEDS…</span>
+          </div>
+          <h2 id="frontier-update-title">Real-time research stream.</h2>
+          <p id="frontier-update-summary">
+            Streaming fresh ZKML, GPU confidential computing, optimistic/LSH verification, batch-invariant determinism,
+            and compute-governance preprints alongside 27 curated 2026 breakthroughs.
+          </p>
+        </div>
+        <div class="radar-controls">
+          <button type="button" class="radar-pill-btn" id="toggle-autosync" aria-pressed="true" title="Toggle continuous 5-minute background polling">
+            Auto-sync: ON
+          </button>
+          <button type="button" id="sync-live" class="text-button">↻ Sync now</button>
+          <button type="button" id="read-frontier" class="primary">2026 Briefing ↗</button>
+        </div>
+      </div>
+
+      <div id="live-stream-strip" class="live-stream-strip" role="region" aria-label="Incoming live preprints"></div>
+
+      <div class="frontier-update-actions">
+        <button type="button" id="latest-live-stream" class="text-button">Filter all live preprints ↓</button>
+        <button type="button" id="latest-zkml" class="text-button">Browse 2026 ZKML &amp; Proofs ↓</button>
+        <button type="button" id="latest-governance" class="text-button">Browse Governance &amp; Agents ↓</button>
+      </div>
+    </section>
+
+    <section id="landscape" class="landscape-section" aria-labelledby="landscape-title">
+      <div class="eyebrow">
+        <span class="eyebrow-index">02 //</span> COMPLETE TAXONOMY &amp; GUIDED CURRICULA · 1977–2026
+      </div>
+      <div class="heading-row">
+        <div>
+          <h2 id="landscape-title">Twelve canonical domains.<br>One verification stack.</h2>
+          <p>
+            Every layer of AI compute verification—mapped by its governing mathematical equation,
+            foundational landmarks, and 2026 systems frontier. Select any note to inspect its threat model and formal derivation.
+          </p>
+        </div>
+        <button type="button" class="text-button" id="view-corpus-graph">Open verification lab ↓</button>
+      </div>
+
+      <div id="landscape-grid" class="landscape-grid"></div>
+
+      <div class="roadmaps-block" aria-labelledby="roadmaps-heading">
+        <div class="roadmaps-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-index">CURRICULA //</span> STRUCTURED READING PATHS</div>
+            <h3 id="roadmaps-heading">Follow a guided 8-paper progression from primitives to 2026 frontiers.</h3>
+          </div>
+          <div id="roadmap-tabs" class="roadmap-tabs" role="tablist" aria-label="Guided learning paths"></div>
+        </div>
+        <div id="roadmap-stage" class="roadmap-stage" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="equations-section" class="equations-section" aria-labelledby="equations-title">
+      <div class="eyebrow">
+        <span class="eyebrow-index">03 //</span> FORMAL OPERATORS &amp; NUMERICAL LAB
+      </div>
+      <div class="heading-row">
+        <div>
+          <h2 id="equations-title">From Freivalds &amp; sumchecks<br>to power bounds &amp; API tails.</h2>
+          <p>Explore formal verification operators, sweep cryptographic/statistical parameters, and run real-time Pareto, bisection, and lineage visualizations.</p>
+        </div>
+      </div>
+      <div class="equations-shell">
+        <div id="equation-tabs" class="equation-tabs" role="tablist" aria-label="AI compute verification mathematical paradigms"></div>
+        <div id="equation-stage" class="equation-stage" role="tabpanel" aria-live="polite"></div>
+      </div>
+
+      <div class="visual visual-embedded" aria-label="Interactive verification protocol lab">
+        <div class="visual-top">
+          <div class="visual-modes" role="tablist" aria-label="Verification visualization mode">
+            <button type="button" class="visual-mode-btn" id="mode-pareto" data-visual-mode="protocol-surface" role="tab" aria-selected="true">Pareto Surface</button>
+            <button type="button" class="visual-mode-btn" id="mode-bisection" data-visual-mode="bisection-game" role="tab" aria-selected="false">Bisection &amp; Sumcheck</button>
+            <button type="button" class="visual-mode-btn" id="mode-corpus" data-visual-mode="corpus" role="tab" aria-selected="false">Corpus Graph</button>
+          </div>
+          <span class="visual-fig-tag">FIG. 002 · VERIFICATION LAB</span>
+        </div>
+        <div class="visual-viewport">
+          <canvas id="network" aria-label="Interactive Pareto trade-off manifold, opML/Verde bisection dispute simulation, and empirical corpus lineage graph"></canvas>
+        </div>
+        <div class="visual-bottom">
+          <span class="visual-readout">
+            <i class="status-dot" aria-hidden="true"></i>
+            <span id="visual-readout">Initializing verification manifold…</span>
+          </span>
+          <div class="visual-controls">
+            <button type="button" class="visual-ctrl-btn" id="visual-perturb">↻ Cycle Workload</button>
+            <button type="button" id="motion" aria-pressed="false">Ⅱ Pause</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="library" class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div class="eyebrow">
+          <span class="eyebrow-index">04 //</span> CURATED RESEARCH CORPUS &amp; LIVE ARCHIVE
+        </div>
+        <div class="heading-row">
+          <div>
+            <h2 id="library-title">Built to be verified.</h2>
+            <p>Search protocols, threat models, authors, venues, and formal derivations across nearly five decades of verifiable compute.</p>
+          </div>
+          <div class="library-head-actions">
+            <button type="button" class="text-button" id="export-reading-list" title="Download saved reading list as Markdown">↓ Export reading list (.md)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="library-layout">
+        <aside>
+          <div class="aside-header-bar">
+            <span class="aside-title-text">TAXONOMY</span>
+            <div class="taxonomy-switch" role="group" aria-label="Sidebar taxonomy grouping">
+              <button type="button" id="tax-mode-domains" class="tax-switch-btn" aria-pressed="true">12 Domains</button>
+              <button type="button" id="tax-mode-tracks" class="tax-switch-btn" aria-pressed="false">Sub-tracks</button>
+            </div>
+          </div>
+          <div id="categories"></div>
+          <div class="aside-note">
+            <span aria-hidden="true">↗</span>
+            <h3>Trust scales best<br>when auditable openly.</h3>
+            <p>Press <kbd>⌘K</kbd> anytime to jump across papers, operators, and domains.</p>
+            <a id="contribute-link" href="https://github.com/tigerneil/awesome-ai-compute-verification/issues/new" target="_blank" rel="noopener noreferrer">Contribute a resource ↗</a>
+          </div>
+        </aside>
+
+        <div class="results-area">
+          <div class="search-row">
+            <label class="search-wrap" for="search">
+              <span aria-hidden="true">⌕</span>
+              <input id="search" type="search" placeholder="Search ZKML, TEE, opML, TOPLOC, Detent, FlexHEG, authors, venues…" aria-label="Search the library">
+              <kbd>/</kbd>
+            </label>
+            <button type="button" class="filter-chip-btn" id="math-filter" aria-pressed="false" title="Show only notes with formal mathematical formulations">∑ Formal math</button>
+            <button type="button" id="view-toggle" title="Switch to list view" aria-label="Switch to list view">☷ List</button>
+          </div>
+
+          <div class="era-bar" role="group" aria-label="Filter by era or live feed">
+            <button type="button" class="era-pill" id="era-all" data-era="all" aria-pressed="true">All eras</button>
+            <button type="button" class="era-pill" id="era-live" data-era="live" aria-pressed="false">● Live stream</button>
+            <button type="button" class="era-pill" id="era-2026" data-era="2026" aria-pressed="false">2026 Frontier</button>
+            <button type="button" class="era-pill" id="era-modern" data-era="modern" aria-pressed="false">2021–2025 Pillars</button>
+            <button type="button" class="era-pill" id="era-canon" data-era="canon" aria-pressed="false">Foundational ≤2020</button>
+          </div>
+
+          <div class="results-meta">
+            <div class="results-status-wrap">
+              <span id="result-count" aria-live="polite"></span>
+              <button type="button" id="clear-active-filters" class="clear-filters-inline" hidden>✕ Reset filters</button>
+            </div>
+            <label for="sort">
+              Sort
+              <select id="sort" aria-label="Sort resources">
+                <option value="featured">Featured first</option>
+                <option value="latest">Latest online first</option>
+                <option value="chronological">Lineage: 1977 → 2026</option>
+                <option value="az">Title: A–Z</option>
+                <option value="za">Title: Z–A</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="cards" class="cards"></div>
+
+          <div id="empty" hidden>
+            <h3>No resources match these filters.</h3>
+            <p>Try resetting the era or formal-math filter, choosing another domain, or broadening your search query.</p>
+            <button type="button" class="primary" id="reset">Reset all filters ↗</button>
+          </div>
+
+          <button type="button" id="load-more" class="load-more">Explore more resources <span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs" class="labs-section" aria-labelledby="labs-title">
+      <div class="eyebrow">
+        <span class="eyebrow-index">05 //</span> GLOBAL RESEARCH GROUPS &amp; TOOLCHAIN TEAMS
+      </div>
+      <div class="heading-row labs-heading">
+        <div>
+          <h2 id="labs-title">Meet the builders.<br>Audit the proofs.</h2>
+          <p>An unranked directory of academic labs, nonprofits, protocol teams, and hardware groups<br class="desktop-break"> advancing verifiable computing, GPU confidential AI, and compute governance.</p>
+        </div>
+        <div class="labs-stamp">
+          <strong id="lab-total">18</strong>
+          <span>VERIFIED TEAMS</span>
+        </div>
+      </div>
+      <div class="labs-toolbar">
+        <label class="search-wrap" for="lab-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="lab-search" type="search" aria-label="Search research teams" placeholder="Find a lab, team, country, or focus…">
+        </label>
+        <label class="lab-select" for="lab-type">
+          Organization
+          <select id="lab-type">
+            <option value="all">All organizations</option>
+            <option>Academic</option>
+            <option>Industry</option>
+            <option>Nonprofit</option>
+            <option>Protocol</option>
+          </select>
+        </label>
+        <label class="lab-select" for="lab-region">
+          Region
+          <select id="lab-region">
+            <option value="all">All regions</option>
+            <option>North America</option>
+            <option>Europe</option>
+            <option>Asia</option>
+          </select>
+        </label>
+      </div>
+      <div class="labs-controls">
+        <div class="lab-filters" role="group" aria-label="Filter teams by research focus">
+          <button type="button" id="lab-focus-all" data-focus="all" aria-pressed="true">All focus</button>
+          <button type="button" id="lab-focus-zkml" data-focus="ZKML &amp; Crypto" aria-pressed="false">ZKML &amp; Crypto</button>
+          <button type="button" id="lab-focus-tee" data-focus="TEEs &amp; Systems" aria-pressed="false">TEEs &amp; Systems</button>
+          <button type="button" id="lab-focus-gov" data-focus="Governance &amp; Audits" aria-pressed="false">Governance &amp; Audits</button>
+        </div>
+        <span id="lab-results" role="status"></span>
+      </div>
+      <div id="lab-cards" class="lab-grid"></div>
+      <div id="lab-empty" hidden>
+        <h3>No teams match these filters.</h3>
+        <p>Try another topic, organization type, or region.</p>
+        <button type="button" id="lab-reset" class="primary">Clear filters ↗</button>
+      </div>
+      <button type="button" id="lab-more" class="load-more">Explore all teams ↓</button>
+      <div class="labs-footnote">
+        <p>Alphabetical, unranked, and non-exhaustive. Adapted from the living atlas design of <a href="https://github.com/tigerneil/awesome-deep-rl" target="_blank" rel="noopener noreferrer">awesome-deep-rl</a>. Source links reviewed December 25, 2026.</p>
+        <a id="suggest-lab-link" href="https://github.com/tigerneil/awesome-ai-compute-verification/issues/new?title=Suggest%20a%20research%20team" target="_blank" rel="noopener noreferrer">Suggest a team ↗</a>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-index">06 //</span> CONTINUOUS VERIFICATION</div>
+        <h2 id="closing-title">Don’t just trust.<br>Verify end to end.</h2>
+      </div>
+      <button type="button" id="guide" class="primary">Open the 2026 frontier guide ↗</button>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" id="footer-home" href="#">
+      <span class="brand-icon" aria-hidden="true">◈</span>
+      compute verification<span class="brand-atlas">/ atlas</span>
+    </a>
+    <span>An open-source scientific field guide to verifiable AI computation. Reference architecture: <a href="https://github.com/tigerneil/awesome-deep-rl" target="_blank" rel="noopener noreferrer">awesome-deep-rl</a>.</span>
+    <a id="footer-github" href="https://github.com/tigerneil/awesome-ai-compute-verification" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
+  </footer>
+
+  <dialog id="reader" closedby="any" aria-label="Scientific research note reader">
+    <div class="reader-progress-track" aria-hidden="true">
+      <div id="reader-progress" class="reader-progress-fill"></div>
+    </div>
+    <div class="reader-bar">
+      <div class="reader-bar-left">
+        <button type="button" class="reader-action-btn" id="reader-back" hidden>← Back</button>
+        <span class="reader-bar-label">COMPUTE VERIFICATION ATLAS // RESEARCH NOTE</span>
+      </div>
+      <div class="reader-bar-actions">
+        <button type="button" class="reader-action-btn" id="reader-save" aria-pressed="false">▱ Save</button>
+        <button type="button" class="reader-action-btn" id="copy-note-bibtex" title="Copy BibTeX citation">⎘ BibTeX</button>
+        <button type="button" class="reader-action-btn" id="copy-note-link" title="Copy shareable direct link">🔗 Share</button>
+        <button type="button" class="reader-action-btn" id="copy-note-md" title="Copy Markdown &amp; LaTeX source">⎘ Markdown</button>
+        <button type="button" id="close-reader" aria-label="Close research note">✕ Close</button>
+      </div>
+    </div>
+    <article id="reader-content"></article>
+  </dialog>
+
+  <dialog id="cmd-palette" closedby="any" aria-label="Quick navigation and search palette">
+    <div class="cmd-search-bar">
+      <span class="cmd-search-icon" aria-hidden="true">⌕</span>
+      <input id="cmd-input" type="search" placeholder="Jump to any paper, 12 domains, operator, roadmap, or action…" aria-label="Command palette search" autocomplete="off">
+      <button type="button" class="cmd-esc-btn" id="close-cmd-palette" aria-label="Close command palette">ESC</button>
+    </div>
+    <div id="cmd-results" class="cmd-results" role="listbox" aria-label="Matching items"></div>
+    <div class="cmd-footer">
+      <span><kbd>↑</kbd> <kbd>↓</kbd> navigate</span>
+      <span><kbd>↵</kbd> open</span>
+      <span><kbd>ESC</kbd> close</span>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
