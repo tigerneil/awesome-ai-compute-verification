@@ -6,6 +6,13 @@
 
 As frontier AI shifts from isolated lab prototypes to regulated infrastructure, autonomous agents, and decentralized compute swarms, answering **"Did this provider actually run the declared model, training run, and FLOP budget?"** has become a foundational problem spanning cryptography, distributed systems, computer architecture, statistics, and international governance. This repository curates the complete mathematical, systems, hardware, and policy stack for **AI compute verification**.
 
+## Video Preview
+
+[![Compute Verification Atlas — Launch Promo Preview](images/atlas-promo-preview.gif)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/tag/v1.0.0)
+
+**55-second 1080p launch promo** featuring Obsidian Telemetry motion graphics, live captures of the 3D manifold, 12-domain taxonomy, KaTeX research note reader, interactive Pareto/bisection/corpus Verification Lab, `⌘K` palette, dark/light themes, and a synthesized stereo ambient soundtrack.  
+[Watch / Download 1080p MP4 (with audio)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/download/v1.0.0/awesome-ai-compute-verification-promo-1080p.mp4) · [Release Notes (`v1.0.0`)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/tag/v1.0.0) · [Open Live Interactive Atlas ↗](https://tigerneil.github.io/awesome-ai-compute-verification/)
+
 ## Landscape of AI Compute Verification
 
 ![Landscape of AI Compute Verification (1977–2026)](images/landscape.svg)
