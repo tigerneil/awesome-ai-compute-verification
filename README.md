@@ -8,10 +8,10 @@ As frontier AI shifts from isolated lab prototypes to regulated infrastructure, 
 
 ## Video Preview
 
-[![Compute Verification Atlas — Launch Promo Preview](images/atlas-promo-preview.gif)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/tag/v1.0.0)
+[![Compute Verification Atlas — Launch Promo Preview](images/atlas-promo-preview.gif)](https://tigerneil.github.io/awesome-ai-compute-verification/promo.html)
 
 **55-second 1080p launch promo** featuring Obsidian Telemetry motion graphics, live captures of the 3D manifold, 12-domain taxonomy, KaTeX research note reader, interactive Pareto/bisection/corpus Verification Lab, `⌘K` palette, dark/light themes, and a synthesized stereo ambient soundtrack.  
-[Watch / Download 1080p MP4 (with audio)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/download/v1.0.0/awesome-ai-compute-verification-promo-1080p.mp4) · [Release Notes (`v1.0.0`)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/tag/v1.0.0) · [Open Live Interactive Atlas ↗](https://tigerneil.github.io/awesome-ai-compute-verification/)
+[▶ Watch 1080p Launch Promo (with audio)](https://tigerneil.github.io/awesome-ai-compute-verification/promo.html) · [Download MP4 (19.5 MB)](https://raw.githubusercontent.com/tigerneil/awesome-ai-compute-verification/media/awesome-ai-compute-verification-promo-1080p.mp4) · [Release Notes (`v1.0.0`)](https://github.com/tigerneil/awesome-ai-compute-verification/releases/tag/v1.0.0) · [Open Live Interactive Atlas ↗](https://tigerneil.github.io/awesome-ai-compute-verification/)
 
 ## Landscape of AI Compute Verification
 
